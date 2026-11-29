@@ -3,9 +3,9 @@ using UnityEngine.InputSystem;
 
 public class UIWindowManager : MonoBehaviour
 {
+    [SerializeField] private Controller _controller;
     [SerializeField] private Player _player;
 
-    private InputSystem_Actions _actions;
     private UIWindow _window = null;
 
     public void OpenWindow(UIWindow window)
@@ -20,8 +20,7 @@ public class UIWindowManager : MonoBehaviour
         _window.CloseRequested += WindiowCloseRequsetHandler;
         _window.OnOpen();
 
-        _player.Disable();
-        _actions.UI.Enable();
+        _controller.SetState(EControllerState.UI);
     }
 
     public void CloseWindow()
@@ -33,8 +32,7 @@ public class UIWindowManager : MonoBehaviour
             _window = null;
         }
 
-        _actions.UI.Disable();
-        _player.Enable();
+        _controller.SetState(EControllerState.Player);
     }
 
     private void WindiowCloseRequsetHandler() => CloseWindow();
@@ -55,20 +53,15 @@ public class UIWindowManager : MonoBehaviour
         }
     }
 
-    private void Awake()
-    {
-        _actions = new();
-    }
-
     private void OnEnable()
     {
-        _actions.UI.Submit.performed += SubmitHandler;
-        _actions.UI.Cancel.performed += CancelHandler;
+        _controller.Actions.UI.Submit.performed += SubmitHandler;
+        _controller.Actions.UI.Cancel.performed += CancelHandler;
     }
 
     private void OnDisable()
     {
-        _actions.UI.Submit.performed -= SubmitHandler;
-        _actions.UI.Cancel.performed -= CancelHandler;
+        _controller.Actions.UI.Submit.performed -= SubmitHandler;
+        _controller.Actions.UI.Cancel.performed -= CancelHandler;
     }
 }

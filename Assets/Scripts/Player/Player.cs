@@ -3,11 +3,11 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
+    [SerializeField] private Controller _controller;
     [SerializeField] private Attacker _attacker;
     [SerializeField] private AutoAttacker _autoAttacker;
     [SerializeField] private DropSelectionArea _selection;
 
-    private InputSystem_Actions _actions;
     private Camera _mainCamera;
     private bool _canPickUp = true;
     private Game _game;
@@ -17,10 +17,6 @@ public class Player : MonoBehaviour
     public Ray Pointer { get; private set; }
 
     private Game Game => _game ??= Context.Exist() ? Context.Game : null;
-
-    public void Enable() => _actions.Player.Enable();
-
-    public void Disable() => _actions.Player.Disable();
 
     private void PointHandler(InputAction.CallbackContext context)
     {
@@ -46,11 +42,6 @@ public class Player : MonoBehaviour
         }
     }
 
-    private void Awake()
-    {
-        _actions = new();
-    }
-
     private void Start()
     {
         _mainCamera = Camera.main;
@@ -58,19 +49,19 @@ public class Player : MonoBehaviour
 
     private void StartLoadSceneHandler()
     {
-        _actions.Player.Disable();
+        _controller.SetState(EControllerState.None);
     }
 
     private void EndLoadSceneHandler()
     {
-        _actions.Player.Enable();
+        _controller.SetState(EControllerState.Player);
     }
 
     private void OnEnable()
     {
-        _actions.Player.Attack.performed += AttackHandler;
-        _actions.Player.Attack.canceled += AttackHandler;
-        _actions.Player.Point.performed += PointHandler;
+        _controller.Actions.Player.Attack.performed += AttackHandler;
+        _controller.Actions.Player.Attack.canceled += AttackHandler;
+        _controller.Actions.Player.Point.performed += PointHandler;
 
         Game.OnStartLoadScene += StartLoadSceneHandler;
         Game.OnEndLoadScene += EndLoadSceneHandler;
@@ -80,9 +71,9 @@ public class Player : MonoBehaviour
 
     private void OnDisable()
     {
-        _actions.Player.Attack.performed -= AttackHandler;
-        _actions.Player.Attack.canceled -= AttackHandler;
-        _actions.Player.Point.performed -= PointHandler;
+        _controller.Actions.Player.Attack.performed -= AttackHandler;
+        _controller.Actions.Player.Attack.canceled -= AttackHandler;
+        _controller.Actions.Player.Point.performed -= PointHandler;
 
         Game.OnStartLoadScene -= StartLoadSceneHandler;
         Game.OnEndLoadScene -= EndLoadSceneHandler;
