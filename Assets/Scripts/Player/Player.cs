@@ -18,6 +18,10 @@ public class Player : MonoBehaviour
 
     private Game Game => _game ??= Context.Exist() ? Context.Game : null;
 
+    public void Enable() => _actions.Player.Enable();
+
+    public void Disable() => _actions.Player.Disable();
+
     private void PointHandler(InputAction.CallbackContext context)
     {
         MousePosition = context.ReadValue<Vector2>();

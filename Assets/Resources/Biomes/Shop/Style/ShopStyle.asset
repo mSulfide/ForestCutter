@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4998a6b109cb24c44b4a4bc66f32c0ce, type: 3}
+  m_Name: ShopStyle
+  m_EditorClassIdentifier: Assembly-CSharp::BiomeStyle
+  _backgroundColor: {r: 0, g: 0, b: 0, a: 0}
+  _skybox: {fileID: 2100000, guid: 68c0e4218ed33594fbab38bcdebab356, type: 2}
+  _islandPrefab: {fileID: 2760374402982112262, guid: 267193c7d22cf7d4aa38aff83ae6d0e2, type: 3}
