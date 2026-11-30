@@ -24,6 +24,8 @@ public class Context : MonoBehaviour
 
     public static ParticlePlayer GetParticlePlayer() => FindAnyObjectByType<ParticlePlayer>();
 
+    public static UIWindowManager GetUIWindowManager() => FindAnyObjectByType<UIWindowManager>();
+
     private void Awake()
     {
         Initialize();

@@ -1946,6 +1946,11 @@ MonoBehaviour:
       _items:
       - Item: {fileID: 11400000, guid: aa82c05b8019c4a409e82c7761577c2e, type: 2}
         Cost: 10
+  - Level: 2
+    Value:
+      _items:
+      - Item: {fileID: 11400000, guid: c4132a4830e15cd4ba728ea5583c8aa1, type: 2}
+        Cost: 10
 --- !u!4 &907026423
 Transform:
   m_ObjectHideFlags: 0
@@ -6166,9 +6171,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1934820864}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dd41277f09965674894c5cffcf709b32, type: 3}
+  m_Script: {fileID: 11500000, guid: 71fdab502664ca34d918596a73c12a8f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIWindow
+  m_EditorClassIdentifier: Assembly-CSharp::ShopWindow
 --- !u!1 &1952309037
 GameObject:
   m_ObjectHideFlags: 0

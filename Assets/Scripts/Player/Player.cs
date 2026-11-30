@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
+    private const float RayCastDistance = 100f;
+
     [SerializeField] private Controller _controller;
     [SerializeField] private Attacker _attacker;
     [SerializeField] private AutoAttacker _autoAttacker;
@@ -11,6 +13,7 @@ public class Player : MonoBehaviour
     private Camera _mainCamera;
     private bool _canPickUp = true;
     private Game _game;
+    private LayerMask _interactLayer;
 
     public Vector2 MousePosition { get; private set; }
 
@@ -31,7 +34,9 @@ public class Player : MonoBehaviour
     {
         if (context.performed)
         {
-            if (!_attacker.TryAttackByRay(Pointer))
+            if (Physics.Raycast(Pointer, out RaycastHit hit, RayCastDistance, _interactLayer) && hit.collider.TryGetComponent(out Interactable interactable))
+                interactable.Interact();
+            else if (!_attacker.TryAttackByRay(Pointer))
                 _autoAttacker.StartAttack();
             _canPickUp = false;
         }
@@ -45,6 +50,7 @@ public class Player : MonoBehaviour
     private void Start()
     {
         _mainCamera = Camera.main;
+        _interactLayer = LayerMask.GetMask("Interactable");
     }
 
     private void StartLoadSceneHandler()
