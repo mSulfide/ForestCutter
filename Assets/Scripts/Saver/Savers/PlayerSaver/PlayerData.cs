@@ -5,4 +5,5 @@ using System.Collections.Generic;
 public struct PlayerData
 {
     public Dictionary<string, uint> Inventory;
+    public List<EGameLevel> Ways;
 }

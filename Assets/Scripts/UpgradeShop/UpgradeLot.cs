@@ -27,10 +27,8 @@ public class UpgradeLot : MonoBehaviour
     public void PayLevelUp(Inventory wallet)
     {
         Cost cost = GetNextLevelCost();
-        if (IsEnoughMoney(wallet, cost))
+        if (wallet.TryPayCost(cost))
         {
-            foreach (ItemCostPair pair in cost)
-                wallet.Remove(pair.Item, pair.Cost);
             _upgrader.LevelUp();
 
             DealInfo info = new()
@@ -43,14 +41,4 @@ public class UpgradeLot : MonoBehaviour
     }
 
     public void PayLevelUp() => PayLevelUp(transform.parent.GetComponent<UpgradeShop>().Wallet);
-
-    private bool IsEnoughMoney(Inventory wallet, Cost cost)
-    {
-        if (cost == null)
-            return false;
-        foreach (ItemCostPair pair in cost)
-            if (wallet.CountOf(pair.Item) < pair.Cost)
-                return false;
-        return true;
-    }
 }
