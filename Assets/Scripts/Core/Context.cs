@@ -10,12 +10,9 @@ public class Context : MonoBehaviour
 
     public static Storage Storage => Instance != null ? Instance._storage : null;
 
-    public static Settings Settings => Instance._settings ?? (Instance._settings = new());
-
     public static Saves Saves => Instance != null ? Instance._saves : null;
 
     private Storage _storage;
-    private Settings _settings;
     private Saves _saves;
 
     public static bool Exist() => Instance != null;
@@ -53,7 +50,6 @@ public class Context : MonoBehaviour
     private void InitializeServices()
     {
         _storage = new();
-        _settings = new();
         _saves = new();
     }
 
