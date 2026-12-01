@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _backgroundColor: {r: 0.38039216, g: 0.5686275, b: 0.9019608, a: 0}
   _skybox: {fileID: 2100000, guid: bab0ad795b5e73f48a7dffbe68ea759c, type: 2}
-  _islandPrefab: {fileID: 919132149155446097, guid: 03730dcd70aa2a7458fede4000f27603, type: 3}
+  _islandPrefab: {fileID: 4199150786168663236, guid: 26ec90c1132a9e84c9f21625c98fc04a, type: 3}
