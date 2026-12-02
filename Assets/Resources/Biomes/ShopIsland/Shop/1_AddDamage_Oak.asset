@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ee9668feb0339534f80738a5f382acea, type: 3}
-  m_Name: 1_AddDamage
+  m_Name: 1_AddDamage_Oak
   m_EditorClassIdentifier: Assembly-CSharp::PriceList
   _current: {fileID: 11400000, guid: fe79657f8471d894f9bc8518793e80fe, type: 2}
   _costs:

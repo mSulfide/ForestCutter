@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ee9668feb0339534f80738a5f382acea, type: 3}
-  m_Name: 2_Delay
+  m_Name: 2_Delay_Oak
   m_EditorClassIdentifier: Assembly-CSharp::PriceList
   _current: {fileID: 11400000, guid: 1d5dd7a861ec27f42928347babf9c526, type: 2}
   _costs:

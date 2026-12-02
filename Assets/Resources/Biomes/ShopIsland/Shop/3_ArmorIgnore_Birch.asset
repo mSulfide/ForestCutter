@@ -10,10 +10,28 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ee9668feb0339534f80738a5f382acea, type: 3}
-  m_Name: 1_Delay
+  m_Name: 3_ArmorIgnore_Birch
   m_EditorClassIdentifier: Assembly-CSharp::PriceList
-  _current: {fileID: 11400000, guid: 1d5dd7a861ec27f42928347babf9c526, type: 2}
+  _current: {fileID: 11400000, guid: b8931825dfba20b4baaa949f1b973c5d, type: 2}
   _costs:
+  - _items:
+    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
+      Cost: 1
+  - _items:
+    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
+      Cost: 1
+  - _items:
+    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
+      Cost: 1
+  - _items:
+    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
+      Cost: 1
+  - _items:
+    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
+      Cost: 1
+  - _items:
+    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
+      Cost: 1
   - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
       Cost: 1
@@ -22,10 +40,10 @@ MonoBehaviour:
       Cost: 2
   - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 3
+      Cost: 2
   - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 4
+      Cost: 3
   - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
       Cost: 5
@@ -33,51 +51,34 @@ MonoBehaviour:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
       Cost: 10
   - _items:
-    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 15
-  - _items:
-    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 20
-  - _items:
-    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 25
     - Item: {fileID: 11400000, guid: 9b73be155f8e9d042a964dfd65c3f1b0, type: 2}
       Cost: 1
-  - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 30
-    - Item: {fileID: 11400000, guid: 9b73be155f8e9d042a964dfd65c3f1b0, type: 2}
-      Cost: 1
+      Cost: 10
   - _items:
-    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 35
     - Item: {fileID: 11400000, guid: 9b73be155f8e9d042a964dfd65c3f1b0, type: 2}
       Cost: 2
-  - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 40
+      Cost: 10
+  - _items:
     - Item: {fileID: 11400000, guid: 9b73be155f8e9d042a964dfd65c3f1b0, type: 2}
       Cost: 3
-  - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 45
+      Cost: 10
+  - _items:
     - Item: {fileID: 11400000, guid: 9b73be155f8e9d042a964dfd65c3f1b0, type: 2}
       Cost: 4
-  - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 50
+      Cost: 10
+  - _items:
     - Item: {fileID: 11400000, guid: 9b73be155f8e9d042a964dfd65c3f1b0, type: 2}
       Cost: 5
-  - _items:
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 75
+      Cost: 10
   - _items:
+    - Item: {fileID: 11400000, guid: 9b73be155f8e9d042a964dfd65c3f1b0, type: 2}
+      Cost: 6
     - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 100
-  - _items:
-    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 125
-  - _items:
-    - Item: {fileID: 11400000, guid: 1f79ddb2460043145bacb9effbbc0825, type: 2}
-      Cost: 150
-  _message: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C +1"
+      Cost: 10
+  _message: "\u041F\u0440\u043E\u0431\u0438\u0442\u0438\u0435 \u0431\u0440\u043E\u043D\u0438
+    +1"
