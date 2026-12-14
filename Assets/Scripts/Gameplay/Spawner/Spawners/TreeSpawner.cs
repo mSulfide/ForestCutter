@@ -71,9 +71,8 @@ public class TreeSpawner : Spawner
         return tree;
     }
 
-    private GameObject CreateTree(TreeSettings settings)
+    protected GameObject CreateTree(TreeSettings settings, GameObject original)
     {
-        GameObject original = Instantiate(settings.Prefab);
         original.name = settings.name;
 
         Health health = original.TryGetComponent(out Health currentHealth) ? currentHealth : original.AddComponent<Health>();
@@ -84,6 +83,7 @@ public class TreeSpawner : Spawner
             {
                 case RandomDropModule dropModule:
                     Inventory inventory = original.TryGetComponent(out Inventory currentInventory) ? currentInventory : original.AddComponent<Inventory>();
+                    inventory.Clear();
                     foreach (var item in dropModule.Drop)
                         inventory.Add(item.ItemType, item.Count);
                     break;
@@ -104,6 +104,8 @@ public class TreeSpawner : Spawner
 
         return original;
     }
+
+    protected GameObject CreateTree(TreeSettings settings) => CreateTree(settings, Instantiate(settings.Prefab));
 
     private void SetBiome()
     {

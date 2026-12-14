@@ -5,7 +5,7 @@ public class TestSpawner : TreeSpawner
 {
     [SerializeField] private TestAttacker _attacker;
 
-    private readonly Dictionary<GameObject, GameObject> _prefabToTree = new();
+    private readonly Dictionary<TreeSettings, GameObject> _treeToObject = new();
 
     public void Spawn(float time)
     {
@@ -18,18 +18,22 @@ public class TestSpawner : TreeSpawner
         {
             time -= Delay.GetValue();
 
-            TreeSettings tree = TreePool.GetValue();
+            TreeSettings treeSettings = TreePool.GetValue();
 
-            if (!_prefabToTree.ContainsKey(tree.Prefab))
+            GameObject tree;
+            if (!_treeToObject.ContainsKey(treeSettings))
             {
-                GameObject treeObject = Instantiate(tree.Prefab);
-                treeObject.GetComponent<Death>().enabled = false;
-                treeObject.GetComponent<DeathEffect>().enabled = false;
-                _prefabToTree.Add(tree.Prefab, treeObject);
+                tree = CreateTree(treeSettings);
+                tree.GetComponent<Death>().enabled = false;
+                tree.GetComponent<DeathEffect>().enabled = false;
+                _treeToObject.Add(treeSettings, tree);
+            }
+            else
+            {
+                tree = CreateTree(treeSettings, _treeToObject[treeSettings]);
             }
 
-            Health health = _prefabToTree[tree.Prefab].GetComponent<Health>();
-            health.SetMax(tree.Health, true);
+            Health health = tree.GetComponent<Health>();
 
             var info = _attacker.Kill(health);
             totalClick += info.ClickCount;
@@ -38,18 +42,19 @@ public class TestSpawner : TreeSpawner
             if (health.IsAlive)
                 continue;
 
-            /*foreach (var drop in tree.Drop)
-                if (inventory.ContainsKey(drop.ItemType))
-                    inventory[drop.ItemType] += drop.Count;
-                else
-                    inventory.Add(drop.ItemType, drop.Count);*/
+            if (tree.TryGetComponent(out Inventory drops))
+                foreach (var drop in drops)
+                    if (inventory.ContainsKey(drop))
+                        inventory[drop] += drops.CountOf(drop);
+                    else
+                        inventory.Add(drop, drops.CountOf(drop));
 
-            totalDamage += (uint)tree.Health;
+            totalDamage += (uint)treeSettings.Health;
         }
 
         string answer = "";
         foreach (var pair in inventory)
-            answer += $"{totalClick}\t{breakTime}\t{totalDamage}\t{pair.Key.name}\t{pair.Value}\n";
+            answer += $"{totalDamage}\t{pair.Key.name}\t{pair.Value}\n";
 
         GUIUtility.systemCopyBuffer = answer;
     }

@@ -13,79 +13,81 @@ MonoBehaviour:
   m_Name: OakSpawnerUpgrade
   m_EditorClassIdentifier: 
   _modifiers:
-  - Delay: 0.2
-    AddMaxCount: 0
+  - Delay: 7
+    MaxCount: 2
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: ffa2498025c67a24d80463630367e0ac, type: 2}
+        _weight: 1
+  - Delay: 5.7
+    MaxCount: 3
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: ffa2498025c67a24d80463630367e0ac, type: 2}
+        _weight: 9
+      - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
+        _weight: 2
+  - Delay: 4.7
+    MaxCount: 3
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: ffa2498025c67a24d80463630367e0ac, type: 2}
         _weight: 3
       - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
         _weight: 1
-  - Delay: 0.4
-    AddMaxCount: 1
+  - Delay: 4.25
+    MaxCount: 3
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: ffa2498025c67a24d80463630367e0ac, type: 2}
-        _weight: 1
+        _weight: 5
       - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
-        _weight: 1
-  - Delay: 0.7
-    AddMaxCount: 1
+        _weight: 4
+  - Delay: 3.8
+    MaxCount: 3
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: ffa2498025c67a24d80463630367e0ac, type: 2}
+        _weight: 4
+      - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
+        _weight: 5
+  - Delay: 3.575
+    MaxCount: 3
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: ffa2498025c67a24d80463630367e0ac, type: 2}
         _weight: 1
       - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
         _weight: 3
-  - Delay: 0.9
-    AddMaxCount: 1
+  - Delay: 3.39
+    MaxCount: 4
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
-        _weight: 1
-  - Delay: 1.1
-    AddMaxCount: 2
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
-        _weight: 7
+        _weight: 8
       - _value: {fileID: 11400000, guid: f35e4084df538f1498494b11df69a146, type: 2}
         _weight: 1
-  - Delay: 1.2
-    AddMaxCount: 2
+  - Delay: 3.035
+    MaxCount: 4
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
+        _weight: 4
+      - _value: {fileID: 11400000, guid: f35e4084df538f1498494b11df69a146, type: 2}
+        _weight: 1
+  - Delay: 2.95
+    MaxCount: 4
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
         _weight: 3
-      - _value: {fileID: 11400000, guid: f35e4084df538f1498494b11df69a146, type: 2}
-        _weight: 1
-  - Delay: 1.7
-    AddMaxCount: 2
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
-        _weight: 1
-      - _value: {fileID: 11400000, guid: f35e4084df538f1498494b11df69a146, type: 2}
-        _weight: 1
-  - Delay: 2
-    AddMaxCount: 2
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
-        _weight: 1
       - _value: {fileID: 11400000, guid: f35e4084df538f1498494b11df69a146, type: 2}
         _weight: 2
-  - Delay: 2.2
-    AddMaxCount: 2
+  - Delay: 2.892
+    MaxCount: 5
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: 7282727e0d17e134e92b6dc19e82b8fd, type: 2}
-        _weight: 1
+        _weight: 2
       - _value: {fileID: 11400000, guid: f35e4084df538f1498494b11df69a146, type: 2}
-        _weight: 4
-  - Delay: 2.4
-    AddMaxCount: 2
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: f35e4084df538f1498494b11df69a146, type: 2}
-        _weight: 1
+        _weight: 3

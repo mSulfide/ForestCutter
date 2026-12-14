@@ -11,7 +11,7 @@ public class TreePusher : MonoBehaviour
 
     private void AttackHandler(AttackInfo info)
     {
-        StartCoroutine(Push(transform.position - info.Position, info.Force));
+        StartCoroutine(Push(transform.position - info.Position, info.Damage != 0 ? info.Force : 0f));
     }
 
     private IEnumerator Push(Vector3 direction, float force)

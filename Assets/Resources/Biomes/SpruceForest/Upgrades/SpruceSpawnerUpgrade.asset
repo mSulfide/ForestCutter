@@ -13,83 +13,85 @@ MonoBehaviour:
   m_Name: SpruceSpawnerUpgrade
   m_EditorClassIdentifier: 
   _modifiers:
-  - Delay: 0.8
-    AddMaxCount: 0
+  - Delay: 7.5
+    MaxCount: 2
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
         _weight: 1
-  - Delay: 1.2
-    AddMaxCount: 1
+  - Delay: 6.95
+    MaxCount: 2
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
-        _weight: 8
+        _weight: 4
       - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
         _weight: 1
-  - Delay: 1.5
-    AddMaxCount: 1
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
-        _weight: 6
-      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
-        _weight: 1
-  - Delay: 1.8
-    AddMaxCount: 2
+  - Delay: 6.6
+    MaxCount: 3
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
         _weight: 3
       - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
         _weight: 2
-  - Delay: 2
-    AddMaxCount: 2
+  - Delay: 6.36
+    MaxCount: 4
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
+        _weight: 38
+      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
+        _weight: 62
+  - Delay: 6
+    MaxCount: 4
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
         _weight: 1
       - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
         _weight: 3
-  - Delay: 2.1
-    AddMaxCount: 3
+  - Delay: 5.8
+    MaxCount: 5
     TreePool:
       _values:
-      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
-        _weight: 6
       - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
-        _weight: 3
-      - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
-        _weight: 1
-  - Delay: 2.2
-    AddMaxCount: 3
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
-        _weight: 6
-      - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
-        _weight: 1
-  - Delay: 2.4
-    AddMaxCount: 4
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
-        _weight: 3
-      - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
-        _weight: 1
-  - Delay: 2.8
-    AddMaxCount: 4
-    TreePool:
-      _values:
-      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
         _weight: 2
+      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
+        _weight: 7
       - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
         _weight: 1
-  - Delay: 3.5
-    AddMaxCount: 5
+  - Delay: 5.6
+    MaxCount: 5
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: 50b49367d03367f488aaa27707050ce8, type: 2}
+        _weight: 1
+      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
+        _weight: 7
+      - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
+        _weight: 2
+  - Delay: 5.4
+    MaxCount: 5
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
+        _weight: 3
+      - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
+        _weight: 1
+  - Delay: 5.2
+    MaxCount: 6
     TreePool:
       _values:
       - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
         _weight: 1
       - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
+        _weight: 1
+  - Delay: 5
+    MaxCount: 6
+    TreePool:
+      _values:
+      - _value: {fileID: 11400000, guid: f71cb6364230cee4fb3e2c3761a5ed0d, type: 2}
         _weight: 3
+      - _value: {fileID: 11400000, guid: 26fb1e749837a5444baf46d9d2a7da1d, type: 2}
+        _weight: 7

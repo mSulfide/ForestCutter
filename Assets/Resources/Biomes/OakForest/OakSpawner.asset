@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8722cce7c5a2fc740bec7ef813cf0580, type: 3}
   m_Name: OakSpawner
   m_EditorClassIdentifier: 
-  _maxSpawnCount: 2
-  _delay: 5
+  _maxSpawnCount: 1
+  _delay: 7.5
   _treePool:
     _values:
-    - _value: {fileID: 11400000, guid: ffa2498025c67a24d80463630367e0ac, type: 2}
+    - _value: {fileID: 11400000, guid: d22fe7f1faef4c542aedce919eb38c20, type: 2}
       _weight: 1

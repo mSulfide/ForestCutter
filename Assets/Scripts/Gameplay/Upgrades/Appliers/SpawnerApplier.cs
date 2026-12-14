@@ -11,8 +11,8 @@ public class SpawnerApplier : UpgradeApplier<SpawnerUpgradeInfo>
 
     public override void Invoke(SpawnerUpgradeInfo upgrade)
     {
-        _addMaxCount.SetModifier(upgrade.AddMaxCount);
-        _delayUpgrade.SetModifier(upgrade.Delay);
+        _addMaxCount.SetModifier(Mathf.Max(upgrade.MaxCount - _spawner.MaxSpawnCount.BaseValue, 0));
+        _delayUpgrade.SetModifier(Mathf.Max(_spawner.Delay.BaseValue - upgrade.Delay, 0f));
         _poolUgrade.SetValue(upgrade.TreePool);
     }
 

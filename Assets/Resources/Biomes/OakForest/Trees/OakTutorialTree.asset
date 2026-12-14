@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 585688b6f80c246458c3dffa7a79ecd2, type: 3}
+  m_Name: OakTutorialTree
+  m_EditorClassIdentifier: Assembly-CSharp::TreeSettings
+  _prefab: {fileID: 7072537399471072765, guid: 649142af2e27ae940842939c0ce72938, type: 3}
+  _health: 35
+  _modules:
+  - rid: 8636408863082152006
+  - rid: 8636408863082152005
+  references:
+    version: 2
+    RefIds:
+    - rid: 8636408863082152005
+      type: {class: ArmorModule, ns: , asm: Assembly-CSharp}
+      data:
+        _armor: 0
+        _damageThreshold: 5
+    - rid: 8636408863082152006
+      type: {class: RandomDropModule, ns: , asm: Assembly-CSharp}
+      data:
+        _drops:
+        - _itemType: {fileID: 11400000, guid: aa82c05b8019c4a409e82c7761577c2e, type: 2}
+          _count:
+            _values:
+            - _value: 1
+              _weight: 3
+            - _value: 2
+              _weight: 1
