@@ -6,6 +6,8 @@ using UnityEngine;
 
 public class Storage
 {
+    private readonly Dictionary<string, object> _data = new();
+
     public Storage()
     {
         string path = GetPath("", type: EFileType.Directory);
@@ -15,17 +17,40 @@ public class Storage
         }
     }
 
+    public void Dump()
+    {
+        foreach (var data in _data)
+        {
+            if (!Directory.Exists(Path.GetDirectoryName(data.Key)))
+                Directory.CreateDirectory(Path.GetDirectoryName(data.Key));
+
+            string json = JsonConvert.SerializeObject(data.Value);
+
+            File.WriteAllText(data.Key, json);
+        }
+    }
+
     public void Save(string fileName, object data, EPathOption option = EPathOption.LocalSave)
     {
         //Debug.Log($"Save: {fileName}");
         string path = GetPath(fileName, option: option);
 
-        if (!Directory.Exists(Path.GetDirectoryName(path)))
-            Directory.CreateDirectory(Path.GetDirectoryName(path));
+        if (option == EPathOption.LocalSave)
+        {
+            if (_data.ContainsKey(path))
+                _data[path] = data;
+            else
+                _data.Add(path, data);
+        }
+        else
+        {
+            if (!Directory.Exists(Path.GetDirectoryName(path)))
+                Directory.CreateDirectory(Path.GetDirectoryName(path));
 
-        string json = JsonConvert.SerializeObject(data);
-        //Debug.Log(json);
-        File.WriteAllText(path, json);
+            string json = JsonConvert.SerializeObject(data);
+            //Debug.Log(json);
+            File.WriteAllText(path, json);
+        }
     }
 
     public void Append(string fileName, object data, EPathOption option = EPathOption.LocalSave)
@@ -57,11 +82,21 @@ public class Storage
         //Debug.Log($"Load: {fileName}");
         string path = GetPath(fileName, option: option);
 
+        if (_data.ContainsKey(path) && _data[path] is T data)
+            return data;
+
         if (File.Exists(path))
         {
             string json = File.ReadAllText(path);
             //Debug.Log(json);
-            return JsonConvert.DeserializeObject<T>(json);
+            T jsonData = JsonConvert.DeserializeObject<T>(json);
+
+            if (_data.ContainsKey(path))
+                _data[path] = jsonData;
+            else
+                _data.Add(path, jsonData);
+
+            return jsonData;
         }
 
         return defaultValue;

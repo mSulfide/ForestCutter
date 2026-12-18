@@ -40,6 +40,10 @@ public class GlobalSaver : MonoBehaviour
 
     private void OnApplicationQuit()
     {
-        Save();
+        if (enabled)
+        {
+            Save();
+            Context.Storage.Dump();
+        }
     }
 }

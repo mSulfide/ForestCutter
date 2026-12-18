@@ -22,10 +22,7 @@ public class Game : MonoBehaviour
         if (IsPlaying())
             throw new InvalidOperationException("Game is already started!");
 
-        _state = new()
-        {
-            Name = name
-        };
+        _state = new(name);
         if (startLevel.HasValue)
             _state.Level = startLevel.Value;
 
